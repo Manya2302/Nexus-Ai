@@ -16,40 +16,40 @@ Nexus AI is built on a layered, evolutionary multi-agent architecture. Lower lay
 
 ```mermaid
 flowchart BT
-    subgraph Layer 5: Board & Governance
+    subgraph Layer5["Layer 5: Board & Governance"]
         Gov[Governance Agent]
         Board[Board Advisor]
         Market[Market Intelligence]
         Sim[Simulation Twin]
     end
     
-    subgraph Layer 4: Strategy & Forecasting
+    subgraph Layer4["Layer 4: Strategy & Forecasting"]
         Health[Enterprise Health Engine]
         Resource[Resource Optimization]
         Forecast[Forecasting Agent]
     end
     
-    subgraph Layer 3: Memory & Intelligence
+    subgraph Layer3["Layer 3: Memory & Intelligence"]
         Mem[Org Memory Agent]
         Dec[Decision Intel Agent]
         Risk[Risk Intel Agent]
         Graph[Knowledge Graph Agent]
     end
     
-    subgraph Layer 2: Secure Execution
+    subgraph Layer2["Layer 2: Secure Execution"]
         Audit[Audit & Compliance Engine]
         Vault[Credential Vault / API Integrations]
     end
     
-    subgraph Layer 1: Core Agents
+    subgraph Layer1["Layer 1: Core Agents"]
         Chief[Chief of Staff / Router]
         ExecAgents[Execution Agents: Calendar, Meeting, Email]
     end
 
-    Layer 1 --> Layer 2
-    Layer 2 --> Layer 3
-    Layer 3 --> Layer 4
-    Layer 4 --> Layer 5
+    Layer1 --> Layer2
+    Layer2 --> Layer3
+    Layer3 --> Layer4
+    Layer4 --> Layer5
 ```
 
 ---
@@ -199,7 +199,7 @@ As operations are carried out, execution reports are compiled, digested, and pre
 
 ```mermaid
 graph LR
-    subgraph Data Ingest
+    subgraph DataIngest["Data Ingest"]
         logs[Execution Logs] --> Mem[Memory Agent]
         notes[Meeting Notes] --> Mem
         tasks[Task Outcomes] --> Mem
@@ -207,7 +207,7 @@ graph LR
     
     Mem --> VecDB[(Semantic Vector Database)]
     
-    subgraph Analysis & Query
+    subgraph AnalysisQuery["Analysis & Query"]
         VecDB --> DecisionAgent[Decision Intel Agent]
         VecDB --> RiskAgent[Risk Intel Agent]
     end
@@ -221,12 +221,12 @@ Layer 5 blends external macroeconomic environments with internal capabilities to
 
 ```mermaid
 graph TD
-    subgraph External Inputs
+    subgraph ExternalInputs["External Inputs"]
         WS[Macro Web Signals] --> Market[Market Intel Agent]
         Comp[Competitor Feeds] --> Market
     end
 
-    subgraph Internal Inputs
+    subgraph InternalInputs["Internal Inputs"]
         Metrics[Enterprise Metrics] --> Opt[Autonomous Optimization Agent]
         Twin[Simulation Twin] --> Opt
         Rules[Compliance Rules] --> Gov[Governance Agent]
